@@ -36,3 +36,8 @@ models/*
 .env.*
 *.pem
 *.key
+
+# Local-only helpers (not pushed)
+scripts/
+slides/presentation_script.*
+assets/
