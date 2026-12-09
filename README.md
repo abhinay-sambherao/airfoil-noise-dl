@@ -4,7 +4,8 @@ Deep Learning Project 2 — regression with dense neural networks on the NASA Ai
 
 **Author:** Abhinay Sambherao (100008187)  
 **Course:** Machine Learning / Deep Learning  
-**Presentation:** 9 December 2026 (per project brief)
+**Presentation:** 9 December 2026 (per project brief)  
+**Final report:** this README (summary) + notebooks/reports (full evidence)
 
 ## Project summary
 
@@ -58,6 +59,21 @@ Deep Learning Project 2 — regression with dense neural networks on the NASA Ai
 ├── scripts/
 └── slides/
 ```
+
+## Task coverage (brief checklist)
+
+| Brief task | Where |
+|---|---|
+| Task 1 — Data understanding (EDA, missing/outliers, relationships, scaling/transform justification) | `notebooks/01_data_understanding.ipynb`, `reports/figures/01-07*`, `reports/data_audit.json` |
+| Task 2 — Classical baselines (>=2 models) | `notebooks/02_baselines.ipynb`, `reports/baseline_results.json` |
+| Task 3 — Mean/median predictors + discussion | `notebooks/02_baselines.ipynb` (Task 3 section) |
+| Task 4 — Sanity checks / pipeline verification (initial loss expected vs observed, learning, tiny-batch overfit, gradients, preprocessing fit on train only) | `notebooks/03_sanity_checks_and_nn_development.ipynb` (Task 4 section), `reports/figures/11_sanity_memorization.png` |
+| Task 5 — NN development (systematic experiments, learning curves, justification, what/why/expected/observed) | `notebooks/03_sanity_checks_and_nn_development.ipynb` (Task 5 section), `reports/figures/12-13*`, `reports/nn_experiments.csv` |
+| Task 6 — Final evaluation (MAE/MSE/RMSE in dB, same test set, comparison across conditions, computational cost) | `notebooks/04_evaluation_error_analysis_deployment.ipynb`, `reports/figures/14-15*`, `reports/final_results.json` |
+| Task 7 — Error analysis / critical interpretation | `notebooks/04_evaluation_error_analysis_deployment.ipynb`, `reports/figures/16-17*` |
+| Task 8 — Deployment / monitoring / risks | `notebooks/04_evaluation_error_analysis_deployment.ipynb` (Task 8 section) |
+| Final reflection | `notebooks/04_evaluation_error_analysis_deployment.ipynb` (Reflection section) + README |
+| Presentation (10 min) | `slides/airfoil_dl_presentation.pptx` / `.pdf` |
 
 ## Reproduce
 
