@@ -1,0 +1,54 @@
+{
+  "task3": {
+    "mean_value_db": 124.71073150634766,
+    "median_value_db": 125.37149810791016
+  },
+  "validation_results": [
+    {
+      "model": "Mean predictor",
+      "split": "val",
+      "mae": 5.510952949523926,
+      "rmse": 6.53246545791626,
+      "mse": 42.67310333251953,
+      "r2": -0.13434842804325853,
+      "notes": "Predict train mean for every sample"
+    },
+    {
+      "model": "Median predictor",
+      "split": "val",
+      "mae": 5.245244026184082,
+      "rmse": 6.335515022277832,
+      "mse": 40.13874816894531,
+      "r2": -0.0669794250735154,
+      "notes": "Predict train median for every sample"
+    },
+    {
+      "model": "Ridge regression",
+      "split": "val",
+      "mae": 3.3526062965393066,
+      "rmse": 4.216049671173096,
+      "mse": 17.775074005126953,
+      "r2": 0.5274979945854749,
+      "notes": "Linear + L2, scaled inputs"
+    },
+    {
+      "model": "Random Forest",
+      "split": "val",
+      "mae": 1.8249799618340363,
+      "rmse": 2.536523139949269,
+      "mse": 6.433949639498098,
+      "r2": 0.8289709314445348,
+      "notes": "400 trees, min_samples_leaf=2"
+    },
+    {
+      "model": "Gradient Boosting",
+      "split": "val",
+      "mae": 1.9177017944094303,
+      "rmse": 2.454744291098095,
+      "mse": 6.025769534678689,
+      "r2": 0.8398212904062474,
+      "notes": "300 trees, lr=0.05, depth=3"
+    }
+  ],
+  "best_classical_model": "Gradient Boosting"
+}

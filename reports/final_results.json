@@ -1,0 +1,86 @@
+{
+  "best_nn": "NN-large lr=1e-2",
+  "best_nn_config": {
+    "hidden_dims": [
+      128,
+      128,
+      64
+    ],
+    "dropout": 0.0,
+    "lr": 0.01,
+    "weight_decay": 0.0
+  },
+  "test_results": [
+    {
+      "model": "Mean predictor",
+      "val_mae": 5.510952949523926,
+      "val_rmse": 6.53246545791626,
+      "val_mse": 42.67310333251953,
+      "val_r2": -0.13434842804325853,
+      "test_mae": 5.681506156921387,
+      "test_rmse": 7.001115322113037,
+      "test_mse": 49.0156135559082,
+      "test_r2": -0.03346862228464009
+    },
+    {
+      "model": "Median predictor",
+      "val_mae": 5.245244026184082,
+      "val_rmse": 6.335515022277832,
+      "val_mse": 40.13874816894531,
+      "val_r2": -0.0669794250735154,
+      "test_mae": 5.723290920257568,
+      "test_rmse": 7.149631023406982,
+      "test_mse": 51.117225646972656,
+      "test_r2": -0.07778013438636022
+    },
+    {
+      "model": "Ridge regression",
+      "val_mae": 3.3526062965393066,
+      "val_rmse": 4.216049671173096,
+      "val_mse": 17.775074005126953,
+      "val_r2": 0.5274979945854749,
+      "test_mae": 3.3844547271728516,
+      "test_rmse": 4.235323905944824,
+      "test_mse": 17.937969207763672,
+      "test_r2": 0.6217872759233067
+    },
+    {
+      "model": "Random Forest",
+      "val_mae": 1.8249799618340357,
+      "val_rmse": 2.536523139949268,
+      "val_mse": 6.433949639498095,
+      "val_r2": 0.8289709314445349,
+      "test_mae": 2.2828952179072273,
+      "test_rmse": 3.2491172651124365,
+      "test_mse": 10.556763002451719,
+      "test_r2": 0.7774161452065118
+    },
+    {
+      "model": "Gradient Boosting",
+      "val_mae": 1.9177017944094303,
+      "val_rmse": 2.454744291098095,
+      "val_mse": 6.025769534678689,
+      "val_r2": 0.8398212904062474,
+      "test_mae": 2.3880016510692923,
+      "test_rmse": 3.1531209921775547,
+      "test_mse": 9.942171991310767,
+      "test_r2": 0.7903744768797161
+    },
+    {
+      "model": "Best NN (NN-large lr=1e-2)",
+      "val_mae": 1.462193250656128,
+      "val_rmse": 1.8585973978042603,
+      "val_mse": 3.4543840885162354,
+      "val_r2": 0.9081745847503816,
+      "test_mae": 2.1121490001678467,
+      "test_rmse": 2.8589465618133545,
+      "test_mse": 8.173575401306152,
+      "test_r2": 0.8276644170148927
+    }
+  ],
+  "notes": [
+    "Test set used once for final evaluation.",
+    "Grouped split by physical configuration prevents leakage.",
+    "Errors are in original dB units (MAE/RMSE) and dB^2 (MSE)."
+  ]
+}
